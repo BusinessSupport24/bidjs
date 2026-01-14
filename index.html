@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BidJS React Integration</title>
+  <!-- BidJS Configuration -->
+  <script>
+    window.bidjs = {
+      config: {
+        clientId: 'demonstration',
+        googleMapsApiKey: '',
+        region: 'eu-west-2',
+        server: 'hove'
+      }
+    }
+  </script>
+  <!-- BidJS Scripts and Styles -->
+  <!-- BidJS script removed here, loaded in App.jsx -->
+  <noscript>
+    <link href="https://static.bidjs.com/5/bootstrap3/css/bidjs--full.min.css" rel="stylesheet" type="text/css">
+  </noscript>
+  <link rel="preload" href="https://static.bidjs.com/5/bootstrap3/css/bidjs--full.min.css" as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
